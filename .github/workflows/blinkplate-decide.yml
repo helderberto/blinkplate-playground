@@ -1,0 +1,17 @@
+name: blinkplate decide
+
+on:
+  issue_comment:
+    types: [edited]
+
+permissions:
+  statuses: write
+
+jobs:
+  decide:
+    if: github.event.issue.pull_request
+    runs-on: ubuntu-latest
+    steps:
+      - run: npx blinkplate decide
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
