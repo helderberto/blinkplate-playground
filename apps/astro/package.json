@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "astro build",
-    "start": "astro preview --port 4312"
+    "start": "astro preview --port 4312 --ignore-lock"
   },
   "dependencies": {
     "astro": "7.5.1"
