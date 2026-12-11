@@ -4,7 +4,7 @@
   "type": "module",
   "packageManager": "pnpm@12.25.1",
   "devDependencies": {
-    "blinkplate": "0.8.0",
+    "blinkplate": "0.10.0",
     "playwright": "1.65.2"
   }
 }

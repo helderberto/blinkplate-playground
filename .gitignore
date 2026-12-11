@@ -1,2 +1,7 @@
 node_modules/
 blinkplate-report/
+.next/
+out/
+dist/
+.astro/
+next-env.d.ts

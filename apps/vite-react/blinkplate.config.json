@@ -1,0 +1,19 @@
+{
+  "setup": "pnpm install --frozen-lockfile",
+  "build": "pnpm --filter vite-react build",
+  "start": "pnpm --filter vite-react start",
+  "url": "http://localhost:4313",
+  "pages": [
+    {
+      "name": "home",
+      "path": "/"
+    },
+    {
+      "name": "pricing",
+      "path": "/pricing"
+    }
+  ],
+  "approve": {
+    "maxDiffRatio": 0.001
+  }
+}

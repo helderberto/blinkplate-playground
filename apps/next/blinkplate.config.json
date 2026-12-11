@@ -1,0 +1,19 @@
+{
+  "setup": "pnpm install --frozen-lockfile",
+  "build": "pnpm --filter next build",
+  "start": "pnpm --filter next start",
+  "url": "http://localhost:4311",
+  "pages": [
+    {
+      "name": "home",
+      "path": "/"
+    },
+    {
+      "name": "pricing",
+      "path": "/pricing"
+    }
+  ],
+  "approve": {
+    "maxDiffRatio": 0.001
+  }
+}

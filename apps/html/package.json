@@ -1,0 +1,9 @@
+{
+  "name": "html",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "echo static",
+    "start": "PORT=4310 node server.mjs"
+  }
+}

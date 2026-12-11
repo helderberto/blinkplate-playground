@@ -1,6 +1,6 @@
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
-const routes = { '/': 'home.html', '/pricing': 'pricing.html', '/checkout': 'checkout.html', '/about': 'about.html', '/docs': 'docs.html' };
+const routes = { '/': 'home.html', '/pricing': 'pricing.html', };
 createServer(async (req, res) => {
   const file = routes[req.url.split('?')[0]];
   if (!file) { res.writeHead(404); res.end('not found'); return; }
