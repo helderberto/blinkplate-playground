@@ -1,2 +1,2 @@
 minimumReleaseAgeExclude:
-  - blinkplate@0.7.0
+  - blinkplate@0.7.0 || 0.8.0
