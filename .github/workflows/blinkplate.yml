@@ -5,7 +5,7 @@ on:
     types: [opened, synchronize, reopened]
 
 permissions:
-  contents: read
+  contents: write
   pull-requests: write
   statuses: write
 
@@ -25,9 +25,21 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm exec playwright install --with-deps chromium
-      - run: pnpm blinkplate run --base "origin/$GITHUB_BASE_REF" --status --comment
+      - run: pnpm blinkplate run --base "origin/$GITHUB_BASE_REF" --status --comment --report-url "$REPORT_URL"
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          REPORT_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/pr-${{ github.event.pull_request.number }}/
+      - if: always()
+        env:
+          PR: ${{ github.event.pull_request.number }}
+          TOKEN: ${{ github.token }}
+        run: |
+          git clone --depth 1 --branch gh-pages "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" pages
+          rm -rf "pages/pr-${PR}"
+          cp -r blinkplate-report "pages/pr-${PR}"
+          git -C pages add -A
+          git -C pages -c user.name=blinkplate -c user.email=blinkplate@users.noreply.github.com commit -m "blinkplate: pr-${PR}" || exit 0
+          git -C pages push origin gh-pages
       - if: always()
         run: cat blinkplate-report/report.md >> "$GITHUB_STEP_SUMMARY"
       - if: always()
