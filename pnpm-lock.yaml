@@ -186,8 +186,8 @@ importers:
   .:
     devDependencies:
       blinkplate:
-        specifier: 0.10.0
-        version: 0.10.0
+        specifier: 0.11.1
+        version: 0.11.1
       playwright:
         specifier: 1.65.2
         version: 1.65.2
@@ -1142,8 +1142,8 @@ packages:
     engines: {node: '>=6.0.0'}
     hasBin: true
 
-  blinkplate@0.10.0:
-    resolution: {integrity: sha512-GwSbit3Gl5zCwEM/kXGxac5SOQA5ZXWGul0YzgDMM4ViADW78Wj8IIZ1jR0enTf1OtANtau1SZWhBK78KlYyGQ==}
+  blinkplate@0.11.1:
+    resolution: {integrity: sha512-YLopfEEQEZ8BXrZlq5ORav/ON49EauVo/5ywxRmuDD917EP6Du8pCTzR2WF7ve5L1d7jGNVcnmeWDAnLwX1ygQ==}
     engines: {node: '>=22.18'}
     hasBin: true
 
@@ -3432,7 +3432,7 @@ snapshots:
 
   baseline-browser-mapping@2.11.43: {}
 
-  blinkplate@0.10.0:
+  blinkplate@0.11.1:
     dependencies:
       pixelmatch: 8.0.0
       playwright: 1.65.2
