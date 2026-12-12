@@ -5,7 +5,7 @@ on:
     types: [opened, synchronize, reopened]
 
 permissions:
-  contents: read
+  contents: write
   pull-requests: write
   statuses: write
 
@@ -33,7 +33,7 @@ jobs:
           pnpm blinkplate run --base "origin/$GITHUB_BASE_REF"
           --config "apps/${{ matrix.app }}/blinkplate.config.json"
           --name "${{ matrix.app }}" --out "reports/${{ matrix.app }}"
-          --status --comment
+          --status --comment --images
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - if: ${{ !cancelled() }}

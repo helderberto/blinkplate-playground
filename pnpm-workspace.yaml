@@ -2,6 +2,6 @@ packages:
   - apps/*
 
 minimumReleaseAgeExclude:
-  - blinkplate@0.11.1
+  - blinkplate
   - '@astrojs/vite-plugin-astro@0.1.6'
   - astro@7.5.1
