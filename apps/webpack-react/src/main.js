@@ -9,7 +9,7 @@ const Home = () =>
 const Pricing = () =>
   h('main', null, h('h1', null, 'Pricing'), h('div', { className: 'grid' },
     h('div', { className: 'card' }, h('b', null, 'Starter'), h('div', { className: 'price' }, '$9'), h('a', { className: 'btn' }, 'Choose Starter')),
-    h('div', { className: 'card' }, h('b', null, 'Team'), h('div', { className: 'price' }, '$24'), h('a', { className: 'btn' }, 'Choose Team')),
+    h('div', { className: 'card' }, h('b', null, 'Team'), h('div', { className: 'price' }, '$29'), h('a', { className: 'btn' }, 'Choose Team')),
     h('div', { className: 'card' }, h('b', null, 'Scale'), h('div', { className: 'price' }, '$79'), h('a', { className: 'btn' }, 'Choose Scale'))));
 const Page = location.pathname === '/pricing' ? Pricing : Home;
 
